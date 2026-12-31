@@ -17,7 +17,7 @@ with st.expander("PROJECT DETAILS"):
     st.dataframe(ml.legitimate_df.head(number))
 
 
-    @st.cache
+    @st.cache_data
     def convert_df(df):
         return df.to_csv().encode('utf-8')
     csv = convert_df(ml.df)

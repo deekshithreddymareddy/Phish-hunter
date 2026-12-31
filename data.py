@@ -6,7 +6,7 @@ import pandas as pd
 import feature_extraction as fe
 
 disable_warnings(InsecureRequestWarning)
-URL_file_name = "verified_online_2.csv"
+URL_file_name = "verified_online.csv"
 data_frame = pd.read_csv(URL_file_name)
 URL_list = data_frame['url'].to_list()
 begin = 35000
